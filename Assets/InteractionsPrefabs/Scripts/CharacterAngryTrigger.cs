@@ -1,3 +1,4 @@
+
 using UnityEngine;
 
 public class CharacterAngryTrigger : MonoBehaviour
@@ -14,71 +15,66 @@ public class CharacterAngryTrigger : MonoBehaviour
     public bool useColorSwapInstead = false;
     public Color angryColor = Color.red;
 
-    private bool wasHighlightEnabled = false;
-    private bool pressedReturnKeyDuringEvent = false;
+    private bool highlightWasEnabledLastFrame;
     private bool triggeredAngryState = false;
     private Material enforcedAngryMat;
 
     private void Awake()
     {
         if (highlightScript == null)
-        {
             highlightScript = GetComponent<InteractableHighlight>();
-        }
 
         if (playerRenderer == null)
-        {
             playerRenderer = GetComponentInChildren<Renderer>();
-        }
 
         if (highlightScript != null)
-        {
-            wasHighlightEnabled = highlightScript.enabled;
-        }
-    }
-
-    private void Update()
-    {
-        if (highlightScript == null) return;
-
-        // Only record the E press while the highlight/event is still active
-        if (highlightScript.enabled && Input.GetKeyDown(returnKey))
-        {
-            pressedReturnKeyDuringEvent = true;
-        }
-
-        // Trigger angry state ONLY if highlight just disabled AND E was pressed during the event
-        if (wasHighlightEnabled && !highlightScript.enabled && pressedReturnKeyDuringEvent)
-        {
-            triggeredAngryState = true;
-        }
-
-        wasHighlightEnabled = highlightScript.enabled;
+            highlightWasEnabledLastFrame = highlightScript.enabled;
     }
 
     private void LateUpdate()
     {
-        if (!triggeredAngryState || playerRenderer == null) return;
+        if (highlightScript == null)
+            return;
 
-        if (useColorSwapInstead)
+        // Detect E even if another script disabled the highlight
+        // earlier in this frame.
+        if (!triggeredAngryState)
         {
-            Material mat = playerRenderer.material;
-            if (mat.HasProperty("_Color") && mat.color != angryColor)
+            bool highlightEnabledNow = highlightScript.enabled;
+            bool pressedE = Input.GetKeyDown(returnKey);
+
+            if (highlightWasEnabledLastFrame &&
+                !highlightEnabledNow &&
+                pressedE)
             {
-                mat.color = angryColor;
+                triggeredAngryState = true;
             }
-            else if (mat.HasProperty("_BaseColor") && mat.GetColor("_BaseColor") != angryColor)
-            {
-                mat.SetColor("_BaseColor", angryColor);
-            }
+
+            highlightWasEnabledLastFrame = highlightEnabledNow;
         }
-        else if (angryMaterial != null)
+
+        // Apply and maintain the angry appearance.
+        if (!triggeredAngryState || playerRenderer == null)
+            return;
+
+        if (!useColorSwapInstead && angryMaterial != null)
         {
-            if (enforcedAngryMat == null || playerRenderer.sharedMaterial != enforcedAngryMat)
+            if (enforcedAngryMat == null ||
+                playerRenderer.sharedMaterial != enforcedAngryMat)
             {
                 playerRenderer.material = angryMaterial;
                 enforcedAngryMat = playerRenderer.sharedMaterial;
             }
+        }
+        else
+        {
+            Material mat = playerRenderer.material;
+
+            if (mat.HasProperty("_Color"))
+                mat.color = angryColor;
+
+            if (mat.HasProperty("_BaseColor"))
+                mat.SetColor("_BaseColor", angryColor);
         }
     }
 }
