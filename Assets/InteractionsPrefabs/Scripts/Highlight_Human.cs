@@ -64,6 +64,7 @@ public class Highlight_Human : MonoBehaviour
             Vector3.Scale(box.size, transform.lossyScale) / 2f,
             transform.rotation
         );
+        Debug.Log("COLLIDERS FOUND: " + colliders.Length);
 
         isNearPlayer = false;
 

@@ -60,15 +60,19 @@ public class PortalSequence : MonoBehaviour
 
     private IEnumerator PlaySequence()
     {
+        
         // Customer 1 walks to Point B and speaks.
         yield return StartCoroutine(
             firstNPC.WalkAndTalk(pointB, firstDialogueDuration)
         );
+        Debug.Log("PORTAL: First customer finished first dialogue.");
 
         if (firstNPCHighlight != null)
         {
             firstNPCHighlight.SetHighlightEnabled(true);
+            Debug.Log("PORTAL: Highlight enabled for first customer.");
             firstNPCHighlight.CheckPlayerNearby();
+            Debug.Log("Detected");
         }
 
         if (choiceTimerImage != null)
