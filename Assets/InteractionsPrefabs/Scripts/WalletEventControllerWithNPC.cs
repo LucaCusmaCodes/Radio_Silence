@@ -25,10 +25,8 @@ public class WalletEventControllerWithNPC : MonoBehaviour
     public KeyCode returnKey = KeyCode.E;       // Key to give the wallet back
 
     [Header("Man Speech Object")]
-    public GameObject manSpeechPrefab;         // Drag your timed speech Canvas/Object prefab here
-    public Transform spawnLocation;
-    public Transform busTransform;
-    public Camera playerCamera;// Optional: Drag a specific spawn point. If empty, spawns at wallet.
+    public GameObject manSpeechPrefab;         // Drag your timed speech Canvas prefab here
+    public Transform uiSpawnPoint;             // Drag your UI spawn point location here
 
     [Header("Player Visual Swap")]
     public Renderer playerRenderer;            // Drag your Player capsule/mesh Renderer here
@@ -132,27 +130,10 @@ public class WalletEventControllerWithNPC : MonoBehaviour
             }
         }
 
-        // Spawn the man's angry speech object / canvas
-        // Spawn speech as a child of the bus
-        if (manSpeechPrefab != null && busTransform != null)
+        // Spawn the man's angry speech canvas at uiSpawnPoint
+        if (manSpeechPrefab != null && uiSpawnPoint != null)
         {
-            GameObject speech = Instantiate(manSpeechPrefab, busTransform);
-
-            // Position speech at the existing spawn point
-            if (spawnLocation != null)
-            {
-                speech.transform.position = spawnLocation.position;
-                speech.transform.rotation = spawnLocation.rotation;
-            }
-
-            // Assign player's camera
-            Canvas speechCanvas = speech.GetComponentInChildren<Canvas>();
-
-            if (speechCanvas != null)
-            {
-                speechCanvas.worldCamera = playerCamera;
-            }
-
+            GameObject speech = Instantiate(manSpeechPrefab, uiSpawnPoint);
             Destroy(speech, 5f);
         }
 

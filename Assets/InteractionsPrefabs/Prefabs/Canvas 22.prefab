@@ -34,7 +34,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -604, y: -135}
+  m_AnchoredPosition: {x: -604, y: -94}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &4427515133216723051
@@ -65,8 +65,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Hello darling, would you mind signing my son''s birthday card, his family''s
-    out of town...
+  m_text: 'Hello darling, would you mind having a little chat with me, its been awfully
+    lonely ever since dear Richard left us...
 
 '
   m_isRightToLeft: 0
