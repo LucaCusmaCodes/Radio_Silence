@@ -332,7 +332,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 46d2e2981553d4f449ff224a62c6c684, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TimedNotification
-  lifetime: 5
+  lifetime: 7
 --- !u!82 &1453881124677449609
 AudioSource:
   m_ObjectHideFlags: 0
