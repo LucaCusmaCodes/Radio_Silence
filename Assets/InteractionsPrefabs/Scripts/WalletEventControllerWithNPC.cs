@@ -81,7 +81,14 @@ public class WalletEventControllerWithNPC : MonoBehaviour
 
     private void Update()
     {
+     
+        Debug.Log("TEST 0: Update is running");
+
         if (!isEventActive) return;
+
+        Debug.Log("TEST 0.1: Wallet event is active");
+
+        // Keep the rest of your existing Update code below!
 
         // Tick timer down
         timer -= Time.deltaTime;
@@ -106,6 +113,7 @@ public class WalletEventControllerWithNPC : MonoBehaviour
 
     private void OnWalletReturned()
     {
+        Debug.Log("TEST 1: OnWalletReturned was called");
         isEventActive = false;
         playerMadeChoice = true;
         MakeCharacterWalk();
@@ -214,8 +222,11 @@ public class WalletEventControllerWithNPC : MonoBehaviour
     }
     private void MakeCharacterWalk()
     {
+        Debug.Log("TEST 2: MakeCharacterWalk was called");
+
         if (backgroundAnimator != null && characterRoot != null && pointB != null)
         {
+            Debug.Log("TEST 3: All references are assigned!");
             StartCoroutine(WalkToPointB());
         }
         else
@@ -226,6 +237,7 @@ public class WalletEventControllerWithNPC : MonoBehaviour
 
     private IEnumerator WalkToPointB()
     {
+        Debug.Log("TEST 4: WalkToPointB coroutine started");
         backgroundAnimator.Play("HumanM@Walk01_Forward", 0, 0f);
 
         // Calculate the direction toward Point B once
@@ -255,6 +267,12 @@ public class WalletEventControllerWithNPC : MonoBehaviour
         // Walk toward Point B
         while (Vector3.Distance(characterRoot.position, pointB.position) > 0.05f)
         {
+            Debug.Log("Character movement started");
+
+            Debug.Log("Current position: " + characterRoot.position);
+
+            Debug.Log("Target position: " + pointB.position);
+
             characterRoot.position = Vector3.MoveTowards(
                 characterRoot.position,
                 pointB.position,
