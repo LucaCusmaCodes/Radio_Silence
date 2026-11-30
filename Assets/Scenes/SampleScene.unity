@@ -67171,7 +67171,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5294816278218220587, guid: ecd7d3cf2ea496847aa85986dbaa9dc4, type: 3}
       propertyPath: m_UiScaleMode
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6269881128940097094, guid: ecd7d3cf2ea496847aa85986dbaa9dc4, type: 3}
       propertyPath: m_Name
@@ -99554,7 +99554,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1767930013463988670, guid: b0a79682fb7256b4dae0b17d57891c31, type: 3}
       propertyPath: m_UiScaleMode
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5317040264609155762, guid: b0a79682fb7256b4dae0b17d57891c31, type: 3}
       propertyPath: m_Name
@@ -145709,7 +145709,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 1
+  m_UiScaleMode: 0
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
   m_ReferenceResolution: {x: 800, y: 600}
@@ -289768,7 +289768,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2925476766753200896, guid: 1911b237b6f68b647bba5665b7d4ec99, type: 3}
       propertyPath: m_UiScaleMode
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8372935464489129812, guid: 1911b237b6f68b647bba5665b7d4ec99, type: 3}
       propertyPath: m_Name
@@ -358218,7 +358218,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7685891217954207844, guid: 557b481083811994c9332e092e1afb33, type: 3}
       propertyPath: m_UiScaleMode
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
@@ -382663,7 +382663,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3557011970806136478, guid: 124313d4db752ad478f37f257aec507c, type: 3}
       propertyPath: m_UiScaleMode
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4502257780750240632, guid: 124313d4db752ad478f37f257aec507c, type: 3}
       propertyPath: m_Enabled
@@ -473533,7 +473533,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3557011970806136478, guid: 124313d4db752ad478f37f257aec507c, type: 3}
       propertyPath: m_UiScaleMode
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4502257780750240632, guid: 124313d4db752ad478f37f257aec507c, type: 3}
       propertyPath: m_Enabled
@@ -561560,7 +561560,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6917064141124392489, guid: 8e37e1041b64dec459030a517b3f5b92, type: 3}
       propertyPath: m_UiScaleMode
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -629396,7 +629396,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6905244750597128994, guid: 3fc942b5ad1525644aaaca38d07918b4, type: 3}
       propertyPath: m_UiScaleMode
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7395843683407716132, guid: 3fc942b5ad1525644aaaca38d07918b4, type: 3}
       propertyPath: m_Pivot.x
@@ -630009,7 +630009,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 951236853350319469, guid: 794b27b2ddc3a57478a4d161876802de, type: 3}
       propertyPath: m_UiScaleMode
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4391415897404023624, guid: 794b27b2ddc3a57478a4d161876802de, type: 3}
       propertyPath: m_Pivot.x
