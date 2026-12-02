@@ -100597,6 +100597,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Create Canvas 9
       objectReference: {fileID: 0}
+    - target: {fileID: 3394982477364797920, guid: dde74db38762fd543b1b3aa399d32819, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6119185427684048544, guid: dde74db38762fd543b1b3aa399d32819, type: 3}
       propertyPath: m_Enabled
       value: 0
@@ -516497,7 +516501,7 @@ PrefabInstance:
     - target: {fileID: -5911988143829886211, guid: 84c668a551e903e41b3f6ca55ca58fa0, type: 3}
       propertyPath: 'm_Materials.Array.data[1]'
       value: 
-      objectReference: {fileID: 2100000, guid: e2426e96e3b2ee343b79cb861890d72a, type: 2}
+      objectReference: {fileID: 2100000, guid: dd8f0702dc9561d42b2d12b18dde7f8f, type: 2}
     - target: {fileID: 919132149155446097, guid: 84c668a551e903e41b3f6ca55ca58fa0, type: 3}
       propertyPath: m_Name
       value: Sitting1 (7)
@@ -578243,7 +578247,7 @@ VideoPlayer:
   m_TargetMaterialProperty: <noninit>
   m_RenderMode: 1
   m_AspectRatio: 2
-  m_DataSource: 0
+  m_DataSource: 1
   m_TimeUpdateMode: 2
   m_PlaybackSpeed: 1
   m_AudioOutputMode: 2
@@ -578251,7 +578255,7 @@ VideoPlayer:
   - {fileID: 0}
   m_DirectAudioVolumes:
   - 1
-  m_Url: 
+  m_Url: https://github.com/LucaCusmaCodes/Radio_Silence/raw/refs/heads/Changes-Branch-that-ALexavier-Made/You%20Failed..mp4
   m_EnabledAudioTracks: 01
   m_DirectAudioMutes: 00
   m_ControlledAudioTrackCount: 1
@@ -603063,7 +603067,7 @@ VideoPlayer:
   m_TargetMaterialProperty: <noninit>
   m_RenderMode: 1
   m_AspectRatio: 2
-  m_DataSource: 0
+  m_DataSource: 1
   m_TimeUpdateMode: 2
   m_PlaybackSpeed: 1
   m_AudioOutputMode: 2
@@ -603071,7 +603075,7 @@ VideoPlayer:
   - {fileID: 0}
   m_DirectAudioVolumes:
   - 1
-  m_Url: 
+  m_Url: https://github.com/LucaCusmaCodes/Radio_Silence/raw/refs/heads/Changes-Branch-that-ALexavier-Made/You%20Fell..mp4
   m_EnabledAudioTracks: 01
   m_DirectAudioMutes: 00
   m_ControlledAudioTrackCount: 1
